@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum Minggu 3 - Layout</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mediaqueries.css">
+</head>
+<body>
+    <nav id="dekstop-nav">
+        <div class="logo">
+            <span class="logo-icon">&#9670;</span>
+            <span class="logo-text">DevStudio</span>
+        </div>
+        <div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <section class="hero" id="profile">
+        <div class="section_pic-container">
+            <div class="particles"></div>
+            <img src="./assets/New Project 45 [F079C79].png" alt="Davin Arichta profile pictures"/>
+        </div>
+        <div class="section_text">
+            <p class="section_text_p1">Hello, I'm</p>
+            <h1 class="title">Davin Arichta</h1>
+            <p class="section_text_p2">Backend Developer</p>
+            <div class="btn-container">
+                <button class="btn btn-color-2" onclick="window.open('./assets/Davin Arichta.pdf')">Download CV</button>
+                <button class="btn btn-color-1" onclick="location.href='./#contact'">Contact Info</button>
+            </div>
+            <div id="socials-container">
+                <img src="./assets/github.png" alt="My Github profile" class="icon" onclick="location.href='https://github.com/'"/>
+            </div>
+        </div>
+    </section>
+    <section id="about">
+        <p class="section_text_p1">Get To Know More</p>
+        <h1 class="title">About Me</h1>
+        <div class="section-container">
+            <div class="about-details-container">
+                <div class="about-containers">
+                    <div class="details-container">
+                        <img src="./assets/experience.png" alt="Experience icon" class="icon"/>
+                        <h3>Experience</h3>
+                        <p>1 Years <br />Backend Development</p>
+                    </div>
+                    <div class="details-container">
+                        <img src="./assets/education.png" alt="Education icon" class="icon"/>
+                        <h3>Education</h3>
+                        <p>Information System <br />Bachelor of Computer Science</p>
+                    </div>
+                </div>
+                <div class="text-container">
+                    <p>As an experienced Backend Developer, I have expertise in building and managing efficient and scalable server infrastructures. With a solid background in programming, I have developed and optimized various reliable and responsive web applications. My skills encompass multiple programming languages and technologies, allowing me to deliver integrated and innovative solutions.</p>
+                </div>
+            </div>
+        </div>
+        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclicl="location.href='./#experience'"/>
+    </section>
+    <section id="experience">
+        <p class="section_text_p1">Explore My</p>
+        <h1 class="title">Experience</h1>
+        <div class="experience-details-container">
+            <div class="about-containers">
+                <div class="details-container" style="--clr:#f5f5dc;">
+                    <h2 class="experience-sub-title">Video Editing</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./assets/New Project 45 [DEE38B5].png" alt="Experience icon" class="icon"/>
+                            <div>
+                                <h3>After Effect</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/New Project 45 [958B113].png" alt="Experience icon" class="icon"/>
+                            <div>
+                                <h3>Premiere Pro</h3>
+                                <p>Basic</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/New Project 45 [72D89AC].png" alt="Experience icon" class="icon"/>
+                            <div>
+                                <h3>PhotoShop</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/New Project 45 [51FD71A].png" alt="Experience icon" class="icon"/>
+                            <div>
+                                <h3>3D Blender</h3>
+                                <p>Basic</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/New Project 45 [FE1CE65].png" alt="Experience icon" class="icon"/>
+                            <div>
+                                <h3>Alight Motion</h3>
+                                <p>Experienced</p>
+                            </div>
+                        </article>
+                    </div>
+                    </div>
+                    <div class="details-container" style="--clr:#f5f5dc;">
+                    <h2 class="experience-sub-title">Backend Development</h2>
+                    <div class="article-container">
+                        <article>
+                            <img src="./assets/New Project 45 [F1E58A7].png" alt="Experience icon" class="icon"/>
+                            <div>
+                                <h3>PostgreSQL</h3>
+                                <p>Basic</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/New Project 45 [98004B9].png" alt="Experience icon" class="icon"/>
+                            <div>
+                                <h3>Node JS</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/New Project 45 [D6D49D3].png" alt="Experience icon" class="icon"/>
+                            <div>
+                                <h3>Express JS</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/New Project 45 [36D5267].png" alt="Experience icon" class="icon"/>
+                            <div>
+                                <h3>Git</h3>
+                                <p>Intermediate</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/New Project 45 [81FE405].png" alt="Experience icon" class="icon"/>
+                            <div>
+                                <h3>MySQL</h3>
+                                <p>Basic</p>
+                            </div>
+                        </article>
+                        <article>
+                            <img src="./assets/New Project 45 [52D8558].png" alt="Experience icon" class="icon"/>
+                            <div>
+                                <h3>Phyton</h3>
+                                <p>Basic</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#projects'"/>
+    </section>
+    <section id="projects">
+        <p class="section_text_p1">Browse My Recent</p>
+        <h1 class="title">Projects</h1>
+        <div class="experience-details-container">
+            <div class="about-containers">
+            <div class="details-container color-container">
+                <div class="article-container">
+                    <img src="./assets/New_Project_71_[783C0BA].png" alt="Project 1" class="project-img"/>
+                </div>
+                <h2 class="experience-sub-title project-title">Project One</h2>
+                <div class="btn-container">
+                    <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">
+                        Github
+                    </button>
+                    <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">
+                        Live Demo
+                    </button>
+                </div>
+            </div>
+            <div class="details-container color-container">
+                <div class="article-container">
+                    <img src="./assets/New_Project_71_[783C0BA].png" alt="Project 2" class="project-img"/>
+                </div>
+                <h2 class="experience-sub-title project-title">Project Two</h2>
+                <div class="btn-container">
+                    <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">
+                        Github
+                    </button>
+                    <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">
+                        Live Demo
+                    </button>
+                </div>
+            </div>
+            <div class="details-container color-container">
+                <div class="article-container">
+                    <img src="./assets/New_Project_71_[783C0BA].png" alt="Project 3" class="project-img"/>
+                </div>
+                <h2 class="experience-sub-title project-title">Project Three</h2>
+                <div class="btn-container">
+                    <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">
+                        Github
+                    </button>
+                    <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">
+                        Live Demo
+                    </button>
+                </div>
+            </div>
+        </div>
+        </div>
+        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#projects'"/>
+    </section>
+    <section id="contact">
+        <p class="section_text_p1">Get in Touch</p>
+        <h1 class="title">Contact Me</h1>
+        <div class="contact-info-upper-container">
+            <div class="contact-info-container">
+                <img src="./assets/email.png" alt="Email icon" class="icon contact-icon email-icon"/>
+                <p><a href="mailto:dafinerlangga123@gmail.com">dafinerlangga123@gmail.com</a></p>
+            </div>
+            <div class="contact-info-container">
+                <img src="./assets/instagram.png" alt="Instagram icon" class="icon contact-icon"/>
+                <p><a href="https://www.instagram.com/jstxiiv/?__pwa=1#">jstxiiv</a></p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>Copyright &#169; 2026 Davin Arichta. All Rights Reserved</p>
+    </footer>
+    <script src="script.js"></script>
+
+    <script>
+    const particlesContainer = document.createElement('div');
+    particlesContainer.className = 'particles-bg';
+    document.body.prepend(particlesContainer);
+
+    for(let i = 0; i < 30; i++) {
+    const particle = document.createElement('div');
+    particle.className = 'particle';
+    particle.style.left = Math.random() * 100 + 'vw';
+    particle.style.top = Math.random() * 100 + 'vh';  // mulai dari posisi random
+    particle.style.animationDelay = Math.random() * 15 + 's';
+    particle.style.animationDuration = (15 + Math.random() * 25) + 's';
+    particlesContainer.appendChild(particle);
+    }
+</script>
+</body>
+</html>
